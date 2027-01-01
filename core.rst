@@ -274,7 +274,7 @@ schematic even though it looks quite similar to :numref:`Figure %s
 .. _reading_sd-core:
 .. admonition:: Further Reading
 
-    `SD-Core <https://opennetworking.org/sd-core/>`__.
+    `SD-Core <https://aetherproject.org/sd-core/>`__.
 
 .. _fig-sd-core:
 .. figure:: figures/Slide22.png

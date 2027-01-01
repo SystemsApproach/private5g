@@ -11,13 +11,13 @@ Docker images (including new images built from source code).
 At a low level, development is a component-specific task, and users
 are referred to documentation for the respective subsystems:
 
-* To develop SD-Core, see the `SD-Core Guide <https://docs.sd-core.opennetworking.org>`__.
+* To develop SD-Core, see the `SD-Core Guide <https://docs.sd-core.aetherproject.org/>`__.
 
 * To develop SD-RAN, see the `SD-RAN Guide <https://docs.sd-ran.org>`__.
 
-* To develop the ROC-based API, see `ROC Development <https://docs.aetherproject.org/master/developer/roc.html>`__.
+* To develop the ROC-based API, see `ROC Development <https://docs.aetherproject.org/developer/roc.html>`__.
 
-* To develop Monitoring Dashboards, see `Monitoring Development <https://docs.aetherproject.org/master/developer/monitoring.html>`__.
+* To develop Monitoring Dashboards, see `Monitoring Development <https://docs.aetherproject.org/developer/monitoring.html>`__.
 
 At a high level, OnRamp provides a means to deploy developmental
 versions of Aether that include local modifications to the standard
@@ -205,9 +205,9 @@ As another example, the ROC and monitoring services allow you to
 program new features by loading alternative "specifications" into the
 running pods (in addition to installing new container images).  This
 approach is described in the `ROC Development
-<https://docs.aetherproject.org/master/developer/roc.html>`__ and
+<https://docs.aetherproject.org/developer/roc.html>`__ and
 `Monitoring Development
-<https://docs.aetherproject.org/master/developer/monitoring.html>`__
+<https://docs.aetherproject.org/developer/monitoring.html>`__
 sections, respectively, and implemented by the ``roc-load`` and
 ``monitor-load`` roles found in ``deps/amp/roles``.
 
